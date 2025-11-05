@@ -25,11 +25,11 @@ export const LayoutPages: FC<LayoutProps> = ({ children }) => {
 					<div className={scss.spinner}></div>
 				</div>
 			) : (
-				<>
+				<div >
 					<Header />
 					<main>{children}</main>
 					<Footer />
-				</>
+				</div>
 			)}
 		</div>
 	);
